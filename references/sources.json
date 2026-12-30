@@ -1,0 +1,32 @@
+[
+  {
+    "id": "R1",
+    "citation": "A. Montanaro, Learning stabilizer states by Bell sampling",
+    "url": "https://arxiv.org/abs/1707.04012",
+    "context": "Uses the linear structure of Bell outcomes of stabilizer states. Here the state can be mixed and the local reports incomplete."
+  },
+  {
+    "id": "R2",
+    "citation": "J. Allcock et al., Reconquering Bell sampling on qudits",
+    "url": "https://arxiv.org/abs/2510.06848",
+    "context": "Extends Bell sampling to qudit learning and testing. This project uses qubits, independent flags and a promised symmetry deficit."
+  },
+  {
+    "id": "R3",
+    "citation": "L. Tang and T. Steckmann, Learning Noise-Robust Stabilizer Structure via Bell Sampling",
+    "url": "https://arxiv.org/abs/2610.03307",
+    "context": "Studies recovery from a Pauli-corrupted source in which the original exact stabilizers may be lost. Here the symmetries belong to the actual source and flags concern only the readout."
+  },
+  {
+    "id": "R4",
+    "citation": "Qudit Stabilizer Learning Cost",
+    "url": "https://github.com/GoGoKo699/Qudit-Stabilizer-Learning-Cost/blob/3b328d54e73be794c61cba83ffa0c17cf839923b/science/copy_upper.md",
+    "context": "An intact packet leads to annihilator reconstruction under a gap. The prefix algorithm prices the availability of each partial test."
+  },
+  {
+    "id": "R5",
+    "citation": "Stabilizer Generator Copy Threshold",
+    "url": "https://github.com/GoGoKo699/Stabilizer-Generator-Copy-Threshold/tree/3938c5c482630a409e55c0846d99c3eeecf8d028",
+    "context": "Asks for one valid fresh label. The present output is a basis of the whole space."
+  }
+]

@@ -1,0 +1,14 @@
+# Learning Pauli symmetries from incomplete Bell reports
+
+Can partial detections reduce the number of shots needed to identify every exact Pauli symmetry?
+
+Yes. If only a fixed number of independent symmetries is missing from a full stabilizer group, the need to see **one complete report** sets the order of the cost at fixed detector yield, gap and confidence. Waiting to collect a full linear-sized batch of complete reports wastes a factor proportional to the number of sites.
+
+- For the physical setup, resource constraints and exact guarantee, read science/model.md before quoting a bound.
+- For the argument and construction, read science/result.md. The route through its main steps is in science/README.md.
+- For the immediate interpretation, begin with README.md. First use short prefixes of the detector array. Learn all exact symmetries they support, then add one site at a time. Commutation with the known symmetries drastically reduces the number of possible extensions. The longest prefixes are expensive but have the fewest directions left to decide.
+- For background and the line of reasoning, follow learning/README.md and learning/milestones.md.
+- For inherited ingredients and distinct claims, use references/README.md.
+- To reproduce the finite examples, consult verification/README.md and run verification/verify.py with Python and NumPy.
+
+The input may be mixed. Each detector independently reports both Bell bits or flags an erasure. The result concerns exact unsigned symmetries of this input, with known dimension and an expectation gap. It does not recover a clean state before preparation noise.
