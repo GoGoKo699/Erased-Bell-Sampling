@@ -43,3 +43,7 @@ Read in order. Each target identifies the step that makes the next question poss
 | M28 | What can a complete shot tell us? | Even with the mixture flags revealed, compare the common and conditional support entropies. | M25, M26 | [How many bits can one complete shot tell us?](../science/result.md#how-many-bits-can-one-complete-shot-tell-us) |
 | M29 | How is high confidence enforced? | Compare two alternatives on the event of receiving no informative complete shot. | M28 | [How many bits can one complete shot tell us?](../science/result.md#how-many-bits-can-one-complete-shot-tell-us) |
 | M30 | What changes at the endpoints? | Distinguish full-rank pure stabilizers, positive deficit mixtures and the known trivial group. | M06, M22, M29 | [Model](../science/model.md) |
+
+## Applying the final milestone to [learning prime symmetries with shared erasures](../science/shared-erasures.md)
+
+Use John Watrous, [*The Theory of Quantum Information*, chapter 2](https://cs.uwaterloo.ca/~watrous/TQI/TQI.2.pdf) (Cambridge, 2018) for the relation between channels, measurement effects and outcome probabilities. Compute the candidate quotient dimension on a visible prefix and sum the geometrically weighted shot allocations. Compare your calculation with the [finite check](../verification/check_shared_erasures.py).

@@ -6,6 +6,10 @@ Yes. If only a fixed number of independent symmetries is missing from a full sta
 
 [Science](science/README.md) · [Model and result](science/model.md) · [Proof](science/result.md) · [Study guide](learning/README.md)
 
+## [Learning prime symmetries with shared erasures](science/shared-erasures.md)
+
+For fixed detection yield 0 < p < 1, the shot cost has order p^(−n) ln(ℓ/δ)/ε. All prime factors share the very same site mask. The [joint analysis](science/shared-erasures.md) connects this model with [Qudit-Stabilizer-Learning-Cost](https://github.com/GoGoKo699/Qudit-Stabilizer-Learning-Cost).
+
 ## How the result works
 
 First use short prefixes of the detector array. Learn all exact symmetries they support, then add one site at a time. Commutation with the known symmetries drastically reduces the number of possible extensions. The longest prefixes are expensive but have the fewest directions left to decide.
