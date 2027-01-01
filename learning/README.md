@@ -15,3 +15,13 @@ Replace a perfect report by its visible coordinates. The linear tests supported 
 Start the [30 milestones](milestones.md) with these ideas in hand. The first ten establish the physical and mathematical inputs. The rest follow the proof and its limits. Each row uses the preceding milestone unless a more specific prerequisite is listed.
 
 [Physical model](../science/model.md) · [Full proof](../science/result.md) · [Overview](../README.md)
+
+<a name="bank-outages"></a>
+
+## When an entire detector bank drops out
+
+Suppose one bank contains 12 of 1,000 detectors, is live in one shot per thousand and the stabilizer deficit is three. Which part of the data should be processed before waiting for that bank?
+
+**Solution.** Use the 988 reliable sites to learn the symmetries supported there. At most 2(12+3) binary dimensions remain in the commuting quotient. Waiting for the rare bank before learning the reliable part could instead charge for all 1,000 sites at the slow rate.
+
+[Full argument](../science/bank-outages.md) · [Check the calculation](../verification/check_bank_outages.py)

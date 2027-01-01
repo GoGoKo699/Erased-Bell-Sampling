@@ -14,3 +14,7 @@ First use short prefixes of the detector array. Learn all exact symmetries they 
 The input may be mixed. Each detector independently reports both Bell bits or flags an erasure. The result concerns exact unsigned symmetries of this input, with known dimension and an expectation gap. It does not recover a clean state before preparation noise.
 
 [Sources](../references/README.md) · [Numerical checks](../verification/README.md) · [Project overview](../README.md)
+
+## [When an entire detector bank drops out](bank-outages.md)
+
+With a shared outage of b detectors and full-bank availability q, the fixed-gap fixed-confidence shot cost has order n+(k+b)/q for stabilizer codimension k between one and n−1.
