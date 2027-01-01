@@ -20,6 +20,12 @@ The input may be mixed. Each detector independently reports both Bell bits or fl
 
 Run `python3 verification/verify.py` with NumPy installed. A three-qubit witness computes probabilities directly in the Bell basis and checks that the full distribution changes while every incomplete marginal agrees. The [verification notes](verification/README.md) give the expected result and scope.
 
+## When an entire detector bank drops out
+
+With a shared outage of b detectors and full-bank availability q, the fixed-gap fixed-confidence shot cost has order n+(k+b)/q for stabilizer codimension k between one and n−1.
+
+[Derivation and scope](science/bank-outages.md) · [Worked example](learning/README.md#bank-outages) · [Finite check](verification/check_bank_outages.py)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
